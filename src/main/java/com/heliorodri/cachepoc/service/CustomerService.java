@@ -1,6 +1,6 @@
 package com.heliorodri.cachepoc.service;
 
-import com.heliorodri.cachepoc.CustomerRepository;
+import com.heliorodri.cachepoc.repository.CustomerRepository;
 import com.heliorodri.cachepoc.domain.Customer;
 import com.heliorodri.cachepoc.dto.CustomerDTO;
 import lombok.RequiredArgsConstructor;

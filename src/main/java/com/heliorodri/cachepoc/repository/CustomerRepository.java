@@ -1,4 +1,4 @@
-package com.heliorodri.cachepoc;
+package com.heliorodri.cachepoc.repository;
 
 import com.heliorodri.cachepoc.domain.Customer;
 import org.springframework.cache.annotation.Cacheable;
